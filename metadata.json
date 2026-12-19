@@ -1,0 +1,6 @@
+{
+  "name": "يويو هيا ♡",
+  "description": "مساعدة شخصية ذكية لتنظيم الدراسة والحياة اليومية — Your Little World, Your Own Pace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
